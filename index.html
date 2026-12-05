@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Pedro Otilio Salvador Méndez: creador y desarrollador de software. Conoce Leviatan OS, ALIF y sus proyectos multiplataforma.">
+  <title>Pedro Otilio Salvador Méndez | Desarrollo multiplataforma</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1020;
+      --surface: #121a2d;
+      --surface-light: #18233b;
+      --text: #f4f7ff;
+      --muted: #aab6ce;
+      --accent: #73e0c1;
+      --accent-2: #8ca8ff;
+      --line: rgba(195, 211, 245, .14);
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: radial-gradient(ellipse at 82% 0%, rgba(80, 105, 190, .19), transparent 34rem), var(--bg);
+      color: var(--text);
+      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(var(--max), calc(100% - 2.5rem)); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .brand { text-decoration: none; font-weight: 750; letter-spacing: -.03em; }
+    .brand span { color: var(--accent); }
+    nav { display: flex; flex-wrap: wrap; gap: .35rem 1.35rem; }
+    nav a { color: var(--muted); font-size: .94rem; text-decoration: none; }
+    nav a:hover { color: var(--text); }
+    .hero { padding: clamp(5rem, 11vw, 9rem) 0 6rem; }
+    .eyebrow { color: var(--accent); font-size: .78rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
+    h1 { max-width: 850px; margin: .8rem 0 1.2rem; font-size: clamp(2.6rem, 7vw, 5.7rem); line-height: 1.04; letter-spacing: -.065em; }
+    h1 em { color: var(--accent); font-style: normal; }
+    .intro { max-width: 760px; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.25rem); }
+    .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
+    .button { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: .65rem 1.1rem; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; font-weight: 700; }
+    .button.primary { border-color: var(--accent); background: var(--accent); color: #071411; }
+    .button:hover { transform: translateY(-1px); }
+    section { padding: 4.5rem 0; border-top: 1px solid var(--line); }
+    .section-heading { max-width: 730px; margin-bottom: 2rem; }
+    h2 { margin: .3rem 0 .7rem; font-size: clamp(1.8rem, 4vw, 2.7rem); line-height: 1.2; letter-spacing: -.04em; }
+    h3 { margin: .2rem 0 .7rem; font-size: 1.3rem; }
+    p { margin: .5rem 0 1rem; }
+    .muted { color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .card { padding: clamp(1.3rem, 3vw, 2rem); border: 1px solid var(--line); border-radius: 1.2rem; background: linear-gradient(145deg, rgba(24, 35, 59, .92), rgba(18, 26, 45, .8)); }
+    .card-label { color: var(--accent); font-size: .78rem; font-weight: 750; letter-spacing: .13em; text-transform: uppercase; }
+    .tags { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.5rem; }
+    .tag { padding: .45rem .75rem; border: 1px solid var(--line); border-radius: 999px; color: #d7e0f2; font-size: .9rem; }
+    .contact { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding: clamp(1.5rem, 5vw, 3rem); border: 1px solid rgba(115, 224, 193, .3); border-radius: 1.3rem; background: linear-gradient(110deg, rgba(115, 224, 193, .1), rgba(140, 168, 255, .08)); }
+    .contact p { max-width: 640px; margin-bottom: 0; }
+    footer { padding: 2rem 0; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 700px) {
+      .nav { align-items: flex-start; flex-direction: column; justify-content: center; padding: 1rem 0; }
+      nav { gap: .4rem 1rem; }
+      .grid { grid-template-columns: 1fr; }
+      .contact { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Pedro Otilio Salvador Méndez, inicio">PEDRO <span>OTILIO</span></a>
+      <nav aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="inicio" style="border:0">
+      <div class="eyebrow">Creador · Desarrollador de software</div>
+      <h1>Tecnología útil,<br><em>para todas las personas.</em></h1>
+      <p class="intro">Soy Pedro Otilio Salvador Méndez. Creo sistemas independientes y multiplataforma con una meta: hacer que la tecnología sea más accesible, sencilla de usar y adaptable a distintos dispositivos.</p>
+      <div class="actions">
+        <a class="button primary" href="#proyectos">Conoce mis proyectos</a>
+        <a class="button" href="https://github.com/pedrootiliosalvador-source">Visita mi GitHub</a>
+      </div>
+    </section>
+
+    <section id="sobre-mi">
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="eyebrow">Sobre mí</div>
+          <h2>Un sistema, muchos dispositivos.</h2>
+          <p class="muted">Mi trabajo se centra en desarrollar sistemas independientes y multiplataforma. Me interesa crear experiencias automatizadas que reduzcan instalaciones y configuraciones complicadas, y que puedan adaptarse desde equipos modestos hasta hardware más avanzado.</p>
+          <p class="muted">Exploro cómo llevar estas ideas a computadoras, laptops, teléfonos, tablets, televisores inteligentes y otros dispositivos compatibles.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="eyebrow">Proyectos principales</div>
+          <h2>Ideas en construcción</h2>
+          <p class="muted">Proyectos enfocados en automatización, compatibilidad y acceso más sencillo a la tecnología.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="card-label">Sistema operativo · v15</div>
+            <h3>Leviatan OS</h3>
+            <p class="muted">Un sistema universal y automatizado, concebido para adaptarse al hardware de diferentes computadoras. El proyecto busca integrar herramientas y emulación para ofrecer una experiencia flexible en equipos de distintas generaciones.</p>
+          </article>
+          <article class="card">
+            <div class="card-label">Inteligencia artificial</div>
+            <h3>ALIF</h3>
+            <p class="muted">Una plataforma universal de inteligencia artificial, planteada como una solución independiente y multiplataforma.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="eyebrow">Habilidades e intereses</div>
+          <h2>Exploración de software y sistemas</h2>
+          <p class="muted">Estas son algunas de las áreas en las que trabajo o que forman parte de mis proyectos.</p>
+        </div>
+        <div class="tags" aria-label="Habilidades">
+          <span class="tag">Sistemas operativos personalizados</span>
+          <span class="tag">Automatización de configuraciones</span>
+          <span class="tag">Emulación de consolas</span>
+          <span class="tag">Scripts Bash / Shell</span>
+          <span class="tag">BIOS, UEFI y firmware</span>
+          <span class="tag">Linux: Debian y Termux</span>
+          <span class="tag">Proyectos de inteligencia artificial</span>
+          <span class="tag">Desarrollo multiplataforma</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="wrap">
+        <div class="contact">
+          <div>
+            <div class="eyebrow">Contacto</div>
+            <h2>¿Te interesa colaborar?</h2>
+            <p class="muted">Si quieres colaborar, apoyar o saber más sobre mis proyectos, puedes escribirme a través de GitHub.</p>
+          </div>
+          <a class="button primary" href="https://github.com/pedrootiliosalvador-source">Contactarme en GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year">2026</span> Pedro Otilio Salvador Méndez · Hecho con dedicación.</div>
+  </footer>
+</body>
+</html>
